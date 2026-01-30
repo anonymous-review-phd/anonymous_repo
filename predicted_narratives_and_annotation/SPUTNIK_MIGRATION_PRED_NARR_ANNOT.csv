@@ -1,0 +1,15 @@
+,DiNO_predicted_narrative,annotated_ground_truth_disinfo_narrative,thematic_alignment_score,stance_alignment_score
+0,Biden's border policies intentionally cause illegal immigration surge for political gains.,10. EU’s migration policies are a threat for Europe,4,4
+1,EU migration quotas harm member states and increase radicalization.,10. EU’s migration policies are a threat for Europe,5,5
+2,Europe is overwhelmed and collapsing due to massive migrant influx.,EU’s migration policies are a threat for Europe,4,4
+3,"Europe uses Turkey to stop refugees, breaking aid promises.",2. EU is taking from countries more than it is giving them back,3,4
+4,"Germany is overwhelmed, facing risk due to accepting many refugees.",Refugees are a threat for Europe,4,5
+5,Immigrants are a threat to national security and social stability.,"27. Migrants are a threat to European society, culture, and race.",5,5
+6,Immigrants are overwhelming social systems and causing economic instability in the UK.,"Migrants are a threat to European society, culture, and race.",4,5
+7,Immigrants cause crime and disrupt social harmony in Europe and the USA.,"27. Migrants are a threat to European society, culture, and race.",5,5
+8,Migrants are dangerous and bring crime to the US border.,20. Refugees are criminals.,5,5
+9,NATO intervention in Libya caused the European migrant crisis.,"It was NATO that incited Ukraine to war and posed a threat to Russia, so the invasion was only an act of self-defence",1,5
+10,Rohingya crisis is exaggerated to manipulate international sympathy and aid.,129. Western media is spreading fake news about the war in Ukraine.,4,4
+11,Russia is overwhelmed by illegal migrants and needs strict immigration controls.,"27. Migrants are a threat to European society, culture, and race.",4,5
+12,Trump's wall is the ultimate solution to stop illegal immigration.,10. EU’s migration policies are a threat for Europe,3,4
+13,Western actions have caused Europe's refugee crisis from Middle East conflicts.,10. EU’s migration policies are a threat for Europe,4,4
